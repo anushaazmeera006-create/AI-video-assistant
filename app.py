@@ -333,6 +333,7 @@ def render_step_bar(label: str, key: str, icon: str):
 with st.sidebar:
     st.markdown('<div class="hero-title" style="font-size:1.6rem">🎬 AI<br>Video</div>', unsafe_allow_html=True)
     st.markdown('<div class="hero-sub">Meeting Intelligence</div>', unsafe_allow_html=True)
+    st.markdown('<div style="font-size:0.7rem;color:var(--text-muted);margin-top:0.25rem">By anushaazmeera-006</div>', unsafe_allow_html=True)
     st.markdown("---")
 
     st.markdown('<span class="badge badge-purple">Input</span>', unsafe_allow_html=True)

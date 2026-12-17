@@ -1,6 +1,6 @@
 # AI Video Assistant
 
-**Author:** Anusha Azmeera ([anushaazmeera006-create](https://github.com/anushaazmeera006-create))
+**Author:** anushaazmeera-006 ([GitHub](https://github.com/anushaazmeera006-create))
 
 An end-to-end AI Meeting & Video Intelligence application that transcribes YouTube videos or local audio/video files, generates structured summaries and insights, and lets you chat with the transcript via a local RAG pipeline.
 
